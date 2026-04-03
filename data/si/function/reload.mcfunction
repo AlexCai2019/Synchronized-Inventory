@@ -1,0 +1,3 @@
+tellraw @a ["歡迎使用 ", {text: "同步背包", color: "blue", bold: true}]
+execute if score #install si_core matches 1 run return run tellraw @a ["本資料包已安裝，可使用指令 ", {text: "/function si:uninstall", color: "red", click_event: {action: "run_command", command: "/function si:uninstall"}, hover_event: {action: "show_text", value: "執行 /function si:uninstall"}}, " 解除安裝。"]
+tellraw @a ["本資料包未安裝，可使用指令 ", {text: "/function si:install", color: "green", click_event: {action: "run_command", command: "/function si:install"}, hover_event: {action: "show_text", value: "執行 /function si:install"}}, " 安裝。"]

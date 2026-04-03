@@ -1,0 +1,33 @@
+{
+	"criteria":
+	{
+		"change":
+		{
+			"trigger": "minecraft:inventory_changed",
+			"conditions":
+			{
+				"player":
+				[
+					{
+						"condition": "minecraft:value_check",
+						"value":
+						{
+							"type": "minecraft:score",
+							"target":
+							{
+								"type": "minecraft:fixed",
+								"name": "#lock"
+							},
+							"score": "si_core"
+						},
+						"range": 0
+					}
+				]
+			}
+		}
+	},
+	"rewards":
+	{
+		"function": "si:change"
+	}
+}

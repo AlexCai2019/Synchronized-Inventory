@@ -1,0 +1,1 @@
+execute if score #install si_core matches 1 run function si:loop
