@@ -21,6 +21,18 @@
 							"score": "si_core"
 						},
 						"range": 0
+					},
+					{
+						"condition": "minecraft:inverted",
+						"term":
+						{
+							"condition": "minecraft:entity_scores",
+							"entity": "this",
+							"scores":
+							{
+								"si_leave": 1
+							}
+						}
 					}
 				]
 			}
